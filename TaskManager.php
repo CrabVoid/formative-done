@@ -27,9 +27,9 @@ function addTask(&$tasks) {
 }
 
 function deleteTask(&$tasks) {
-    $id = input("Ievadiet dzēšamā uzdevuma ID: ");
+    $id = readline("Ievadiet dzēšamā uzdevuma ID: ");
     if (isset($tasks[$id])) {
-        unset($tasks);
+        unset($tasks[$id]);
         echo "Uzdevums dzēsts\n";
     } else {
         echo "Uzdevums nav atrasts\n";
