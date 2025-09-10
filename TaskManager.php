@@ -22,7 +22,7 @@ function viewTask(&$tasks) {
 function addTask(&$tasks) {
     $newContent = readline("Ievadiet jaunu uzdevumu: ");
     $newPriority = readline("Ievadiet svarīgumu: ");
-    $tasks[] = [ 'status' => 'new', 'priority' => 5, 'content' => $newContent ];
+    $tasks[] = [ 'status' => 'new', 'priority' => $newPriority, 'content' => $newContent ];
     echo "Uzdevums pievienots\n";
 }
 
