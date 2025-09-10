@@ -7,7 +7,7 @@ $tasks = [
 ];
 
 function displayTask($task) {
-    echo "ID: {$task['id']}, CONTENT: {$task['content']}, STATUS: {$task['status']}\n";
+    echo "Priority: {$task['priority']}, CONTENT: {$task['content']}, STATUS: {$task['status']}\n";
 }
 
 function viewTask(&$tasks) {
