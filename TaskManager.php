@@ -3,7 +3,7 @@
 $tasks = [
     1 => ['status' => 'done', 'priority' => 2, 'content' => 'konsultācija 15:10'],
     2 => ['status' => 'inprogress', 'priority' => 5, 'content'=> 'aizbraukt uz veikalu 19:00'],
-    3 => ['priority' => 5, 'content'=> 'aizbraukt uz veikalu 19:00'],
+    3 => ['status' => 'inprogress', 'priority' => 5, 'content'=> 'aizbraukt uz veikalu 19:00'],
 ];
 
 function displayTask($task) {
